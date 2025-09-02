@@ -1,0 +1,40 @@
+Home page design inspiration (second example "Mint" ) 
+https://designers.hubspot.com/blog/15-examples-of-homepage-design
+
+About us page design 1 inspiration
+https://dribbble.com/tags/about-us-page
+
+https://cdn.dribbble.com/userupload/11991189/file/original-6cbc6028edb89aa42a8f4f08c8d9e608.png?resize=400x0
+
+About us page design 2  inspiration (“Lonely planet”) 
+https://www.websitebuilderexpert.com/designing-websites/about-us-page-examples/
+
+Services page design inspiration
+https://wpminds.com/service-pages-examples/
+
+How to make a responsive navbar Tutorial
+https://www.w3schools.com/howto/howto_js_topnav_responsive.asp
+
+Making a hero image for homepage with hero text
+https://www.w3schools.com/howto/howto_css_hero_image.asp
+
+Making a drop shadow effect for text with CSS (example 4)
+https://www.w3schools.com/css/css3_shadows.asp
+
+Making a signup form
+https://www.geeksforgeeks.org/html-registration-form/
+
+Form validation using javascript
+https://www.geeksforgeeks.org/form-validation-using-javascript/
+
+Character Check Javascript
+https://stackoverflow.com/questions/9862761/how-to-check-if-character-is-a-letter-in-javascript
+
+Horizontal Image Scroll Gallery Tutorial
+https://www.w3schools.com/howto/howto_css_image_gallery_scroll.asp
+
+CSS transition, change width and height of an element Tutorial
+https://www.w3schools.com/css/css3_transitions.asp
+
+How to make a custom scrollbar with CSS Tutorial
+https://www.w3schools.com/howto/howto_css_custom_scrollbar.asp
